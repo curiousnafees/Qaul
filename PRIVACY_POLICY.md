@@ -1,0 +1,75 @@
+---
+title: Qaul Privacy Policy
+---
+
+# Privacy Policy — Qaul: Quran Widget & Salah
+
+**Effective date:** 18 December 2026
+**App:** Qaul: Quran Widget & Salah (Android, package `io.github.curiousnafees.qaul`)
+**Contact:** curiousnafees@gmail.com
+
+Qaul is a free app with no ads, no accounts, no analytics and no crash reporting. Almost everything it does happens on your phone. This page lists everything that leaves your phone, and when.
+
+## What stays on your phone
+
+These never leave your phone:
+
+- Your favourites, Qur'an bookmarks, reading history and last-read positions
+- Your Daily Muhasabah entries, tasbih count and reminders
+- Your Dear Allah entries and voice recordings
+- Your settings, including your saved location, prayer calculation method and prayer time adjustments
+
+Qaul works out prayer times, Sehri and Iftar times and the Qibla direction on your phone. Your location is not sent anywhere for these.
+
+Android cloud backup is turned off for Qaul. Your data moves only if you use **Settings › Your Data › Export backup**, which saves a file to a place you choose. Qaul does not upload that file anywhere. Dear Allah entries are never part of that backup, so they are lost if you uninstall Qaul or change phones. You can save a text copy of a written entry yourself.
+
+## What leaves your phone
+
+Qaul makes only two kinds of network request. Both use encrypted HTTPS, and Qaul sends no account, advertising ID or device ID with either one.
+
+### 1. The Hijri date: AlAdhan (api.aladhan.com)
+
+- **When:** at most once a day, when a screen shows the Hijri date. If the request fails, Qaul uses its built-in calendar instead.
+- **What is sent:** a calendar date only, such as 18-12-2026. Your location is never sent.
+
+### 2. Masjid Finder: OpenStreetMap (overpass-api.de, overpass.kumi.systems, overpass.private.coffee, nominatim.openstreetmap.org)
+
+- **When:** only when you open Masjid Finder or tap Search again. Nothing is sent if you never use Masjid Finder.
+- **What is sent:** your saved location, which is the same coordinates Qaul uses for prayer times. If you allowed Qaul to use your location, these can be precise GPS coordinates. Qaul also sends a search radius, or a small map area around that point. Qaul tries the Overpass servers in turn and asks Nominatim only if needed.
+- **Why:** to list masjids near you. The results are saved on your phone so that searches nearby can reuse them.
+
+These services are run by the OpenStreetMap community and volunteers, not by Qaul. Their own privacy policies apply, for example the [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
+
+### What every request reveals
+
+Like any internet request, each one shows your IP address to the server that receives it. Each one also sends a simple app label (`Qaul-Android/<version>`). Qaul does not collect, store or receive any of this, because Qaul has no servers.
+
+## Permissions
+
+| Permission | Why Qaul asks |
+|---|---|
+| Location (approximate or precise) | To calculate prayer times and the Qibla on your phone, and to search for masjids near you. Optional: you can choose a city by hand instead. |
+| Notifications | For prayer alerts, reminders and the lock-screen passage, if you turn them on. |
+| Alarms & reminders | So prayer alerts arrive on time. |
+| Run at startup | To reschedule alerts after your phone restarts. |
+| Internet | For the two requests described above. |
+| Microphone | To record a voice entry in Dear Allah. Asked only when you tap Record. Recordings stay in Qaul's private storage. |
+| Fingerprint or screen lock | To lock Dear Allah, if you turn that on. Android does the check; Qaul never sees your fingerprint or PIN. |
+
+You can withdraw any permission at any time in Android Settings.
+
+## Sharing and selling
+
+Qaul does not sell, rent or share your data with anyone for advertising, analytics or any other purpose. The only data that leaves your phone is described above, and it goes only to the services named there, at your request.
+
+## Children
+
+Qaul is suitable for all ages and collects no personal data from anyone, including children.
+
+## Deleting your data
+
+Everything Qaul stores is on your phone. To delete it, clear Qaul's storage in Android Settings or uninstall the app. Qaul holds no copy of your data, so there is nothing more to delete on our side.
+
+## Changes to this policy
+
+If what Qaul sends ever changes, this page will be updated before that version is released, and the effective date above will change. In the app, **Settings › Offline Archive & Licences › Network Use** always lists the requests that version makes.
