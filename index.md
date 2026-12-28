@@ -4,7 +4,7 @@ title: Qaul Privacy Policy
 
 # Privacy Policy — Qaul: Quran Widget & Salah
 
-**Effective date:** 28 December 2026
+**Effective date:** 29 December 2026
 **App:** Qaul: Quran Widget & Salah (Android, package `io.github.curiousnafees.qaul`)
 **Contact:** curiousnafees@gmail.com
 
@@ -18,6 +18,9 @@ These never leave your phone:
 - Your Daily Muhasabah entries, tasbih count and reminders
 - Your Dear Allah entries and voice recordings
 - Your settings, including your saved location, prayer calculation method and prayer time adjustments
+- Period Mode, if you use it: whether it is on, and the dates on which prayer was paused
+
+The Period Mode dates stay strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. Qaul uses them only to pause prayer alerts and to mark those days as excused. It makes no predictions and gives no medical advice.
 
 Qaul works out prayer times, Sehri and Iftar times and the Qibla direction on your phone. Your location is not sent anywhere for these.
 
@@ -49,7 +52,7 @@ Like any internet request, each one shows your IP address to the server that rec
 | Permission | Why Qaul asks |
 |---|---|
 | Location (approximate or precise) | To calculate prayer times and the Qibla on your phone, and to search for masjids near you. Optional: you can choose a city by hand instead. |
-| Notifications | For prayer alerts, reminders and the lock-screen passage, if you turn them on. |
+| Notifications | For prayer alerts, reminders and the lock-screen card. You can change or turn off each of them in Qaul. |
 | Alarms & reminders | So prayer alerts arrive on time. |
 | Run at startup | To reschedule alerts after your phone restarts. |
 | Internet | For the two requests described above. |
