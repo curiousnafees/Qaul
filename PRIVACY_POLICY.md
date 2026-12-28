@@ -18,9 +18,12 @@ These never leave your phone:
 - Your Daily Muhasabah entries, tasbih count and reminders
 - Your Dear Allah entries and voice recordings
 - Your settings, including your saved location, prayer calculation method and prayer time adjustments
+- Your name, if you choose to enter one. It is optional, and you can change or clear it in **Settings › Your Name**
 - Period Mode, if you use it: whether it is on, and the dates on which prayer was paused
 
 The Period Mode dates stay strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. Qaul uses them only to pause prayer alerts and to mark those days as excused. It makes no predictions and gives no medical advice.
+
+Qaul uses your name only to greet you in the app and in its notifications. It is not in any cloud backup and not in the file made by Export backup. Notifications show it on a locked screen only if you set their lock-screen privacy to Public. It leaves your phone only if you turn on **Include my name** and share a card or text yourself.
 
 Qaul works out prayer times, Sehri and Iftar times and the Qibla direction on your phone. Your location is not sent anywhere for these.
 
