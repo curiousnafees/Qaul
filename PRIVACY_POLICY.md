@@ -31,7 +31,7 @@ Android cloud backup is turned off for Qaul. Your data moves only if you use **S
 
 ## What leaves your phone
 
-Qaul makes only two kinds of network request. Both use encrypted HTTPS, and Qaul sends no account, advertising ID or device ID with either one.
+Qaul makes only three kinds of network request. All of them use encrypted HTTPS, and Qaul sends no account, advertising ID or device ID with any of them.
 
 ### 1. The Hijri date: AlAdhan (api.aladhan.com)
 
@@ -46,6 +46,14 @@ Qaul makes only two kinds of network request. Both use encrypted HTTPS, and Qaul
 
 These services are run by the OpenStreetMap community and volunteers, not by Qaul. Their own privacy policies apply, for example the [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 
+### 3. Qur'an audio: EveryAyah (everyayah.com), Islamic Network (cdn.islamic.network), MP3Quran (servers ending in mp3quran.net) and QuranicAudio (download.quranicaudio.com)
+
+- **When:** only when you play or download a recitation. A download you started can carry on in the background until it finishes or you cancel it. While you listen ayah by ayah, Qaul also fetches the next ayah early so there is no gap. Nothing is sent if you never listen.
+- **What is sent:** the address of the audio file, which names the reciter and the surah or ayah, and for some recitations the matching file of word times. Nothing about you is added, and Qaul does not track what you listen to.
+- **What is kept:** surahs you save, and some ayahs you have heard, stay in Qaul's private storage on your phone and play without the internet. They are never uploaded and are not in any backup. You can delete them in **Settings › Qur'an Audio & Downloads**.
+
+These services are run by others, not by Qaul, and their own privacy policies apply. Qaul asks a second service only if the first one fails.
+
 ### What every request reveals
 
 Like any internet request, each one shows your IP address to the server that receives it. Each one also sends a simple app label (`Qaul-Android/<version>`). Qaul does not collect, store or receive any of this, because Qaul has no servers.
@@ -58,7 +66,8 @@ Like any internet request, each one shows your IP address to the server that rec
 | Notifications | For prayer alerts, reminders and the lock-screen card. You can change or turn off each of them in Qaul. |
 | Alarms & reminders | So prayer alerts arrive on time. |
 | Run at startup | To reschedule alerts after your phone restarts. |
-| Internet | For the two requests described above. |
+| Internet | For the three requests described above. |
+| Foreground service (media playback) | To keep a recitation playing, with controls, when you leave Qaul or lock the screen. |
 | Microphone | To record a voice entry in Dear Allah. Asked only when you tap Record. Recordings stay in Qaul's private storage. |
 | Fingerprint or screen lock | To lock Dear Allah, if you turn that on. Android does the check; Qaul never sees your fingerprint or PIN. |
 
