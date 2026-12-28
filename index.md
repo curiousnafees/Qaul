@@ -4,7 +4,7 @@ title: Qaul Privacy Policy
 
 # Privacy Policy — Qaul: Quran Widget & Salah
 
-**Effective date:** 18 December 2026
+**Effective date:** 28 December 2026
 **App:** Qaul: Quran Widget & Salah (Android, package `io.github.curiousnafees.qaul`)
 **Contact:** curiousnafees@gmail.com
 
@@ -35,7 +35,7 @@ Qaul makes only two kinds of network request. Both use encrypted HTTPS, and Qaul
 ### 2. Masjid Finder: OpenStreetMap (overpass-api.de, overpass.kumi.systems, overpass.private.coffee, nominatim.openstreetmap.org)
 
 - **When:** only when you open Masjid Finder or tap Search again. Nothing is sent if you never use Masjid Finder.
-- **What is sent:** your saved location, which is the same coordinates Qaul uses for prayer times. If you allowed Qaul to use your location, these can be precise GPS coordinates. Qaul also sends a search radius, or a small map area around that point. Qaul tries the Overpass servers in turn and asks Nominatim only if needed.
+- **What is sent:** your phone's current location if you allowed Qaul to use Location, which can be precise GPS coordinates. Otherwise, or if your phone cannot find its position, Qaul sends your saved location, which is the one it uses for prayer times. Qaul also sends a search radius, or a small map area around that point. Qaul tries the Overpass servers in turn and asks Nominatim only if needed.
 - **Why:** to list masjids near you. The results are saved on your phone so that searches nearby can reuse them.
 
 These services are run by the OpenStreetMap community and volunteers, not by Qaul. Their own privacy policies apply, for example the [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
