@@ -20,8 +20,11 @@ These never leave your phone:
 - Your settings, including your saved location, prayer calculation method and prayer time adjustments
 - Your name, if you choose to enter one. It is optional, and you can change or clear it in **Settings › Your Name**
 - Period Mode, if you use it: whether it is on, and the dates on which prayer was paused
+- Your Salah tracking choice, the prayers you log as made up (Qada Makeup) and your count of fasts to make up (Missed Fasts)
 
 The Period Mode dates stay strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. Qaul uses them only to pause prayer alerts and to mark those days as excused. It makes no predictions and gives no medical advice.
+
+Qada Makeup and Missed Fasts are also kept strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. If Period Mode is on during Ramadan, Qaul offers to add that day to Missed Fasts. It never adds a day by itself. If you accept, it saves that date so it does not ask again. Fasts you mark by day in Daily Muhasabah, including any you label Qada, are separate and are part of Export backup.
 
 Qaul uses your name only to greet you in the app and in its notifications. It is not in any cloud backup and not in the file made by Export backup. Notifications show it on a locked screen only if you set their lock-screen privacy to Public. It leaves your phone only if you turn on **Include my name** and share a card or text yourself.
 
