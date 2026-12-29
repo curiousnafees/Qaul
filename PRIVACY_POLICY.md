@@ -34,7 +34,7 @@ Android cloud backup is turned off for Qaul. Your data moves only if you use **S
 
 ## What leaves your phone
 
-Qaul makes only three kinds of network request. All of them use encrypted HTTPS, and Qaul sends no account, advertising ID or device ID with any of them.
+Qaul makes only four kinds of network request. All of them use encrypted HTTPS, and Qaul sends no account, advertising ID or device ID with any of them.
 
 ### 1. The Hijri date: AlAdhan (api.aladhan.com)
 
@@ -57,6 +57,14 @@ These services are run by the OpenStreetMap community and volunteers, not by Qau
 
 These services are run by others, not by Qaul, and their own privacy policies apply. Qaul asks a second service only if the first one fails.
 
+### 4. Dala'il al-Khayrat: dalailalkhayrat.com
+
+- **When:** at most once every 14 days, when you open Dala'il al-Khayrat, and whenever you tap **Check for updates** there. Nothing is sent if you never open it. The whole text comes with the app and works offline.
+- **What is sent:** only which section to fetch, such as a dua, one of the eight parts or a list of names, and the languages. Every section is fetched each time, so the requests do not show what you read. There are no IDs and no tracking.
+- **Why:** to keep the text the most accurate version, as the DK Website Team asks. The updated text is saved in Qaul's private storage on your phone and is not in any backup.
+
+This website is run by the DK Website Team, not by Qaul.
+
 ### What every request reveals
 
 Like any internet request, each one shows your IP address to the server that receives it. Each one also sends a simple app label (`Qaul-Android/<version>`). Qaul does not collect, store or receive any of this, because Qaul has no servers.
@@ -69,7 +77,7 @@ Like any internet request, each one shows your IP address to the server that rec
 | Notifications | For prayer alerts, reminders and the lock-screen card. You can change or turn off each of them in Qaul. |
 | Alarms & reminders | So prayer alerts arrive on time. |
 | Run at startup | To reschedule alerts after your phone restarts. |
-| Internet | For the three requests described above. |
+| Internet | For the four requests described above. |
 | Foreground service (media playback) | To keep a recitation playing, with controls, when you leave Qaul or lock the screen. |
 | Microphone | To record a voice entry in Dear Allah. Asked only when you tap Record. Recordings stay in Qaul's private storage. |
 | Fingerprint or screen lock | To lock Dear Allah, if you turn that on. Android does the check; Qaul never sees your fingerprint or PIN. |
