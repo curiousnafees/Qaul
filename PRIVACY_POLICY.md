@@ -23,7 +23,7 @@ These never leave your phone:
 - Period Mode, if you use it: whether it is on, and the dates on which prayer was paused
 - Your Salah tracking choice, the prayers you log as made up (Qada Makeup) and your count of fasts to make up (Missed Fasts)
 
-The Period Mode dates stay strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. Qaul uses them only to pause prayer alerts and to mark those days as excused. It makes no predictions and gives no medical advice.
+The Period Mode dates stay strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. Qaul uses them only to pause prayer alerts and to mark those days as excused. It makes no predictions and gives no medical advice. If you turn on the dhikr nudge, Qaul shows a short note at prayer times while Period Mode is on. The note does not say why it comes, and it follows your lock-screen privacy setting. Taps on the dhikr ring are not saved.
 
 Qada Makeup and Missed Fasts are also kept strictly on your phone. They are not in any cloud backup, not in the file made by Export backup, and never shown in a notification. If Period Mode is on during Ramadan, Qaul offers to add that day to Missed Fasts. It never adds a day by itself. If you accept, it saves that date so it does not ask again. Fasts you mark by day in Daily Muhasabah, including any you label Qada, are separate and are part of Export backup.
 
