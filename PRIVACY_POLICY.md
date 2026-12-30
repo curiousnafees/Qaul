@@ -4,7 +4,7 @@ title: Qaul Privacy Policy
 
 # Privacy Policy — Qaul: Quran Widget & Salah
 
-**Effective date:** 29 December 2026
+**Effective date:** 30 December 2026
 **App:** Qaul: Quran Widget & Salah (Android, package `io.github.curiousnafees.qaul`)
 **Contact:** curiousnafees@gmail.com
 
@@ -19,7 +19,7 @@ These never leave your phone:
 - Your Dear Allah entries and voice recordings, and which comfort verses were shown last (only their numbers), so the same one does not come twice in a row
 - Your Niyyah intentions, which ones you renewed today, and the one shown on Home. Renewals are kept for that day only, with no history or count
 - Your settings, including your saved location, prayer calculation method and prayer time adjustments
-- Your name, if you choose to enter one. It is optional, and you can change or clear it in **Settings › Your Name**
+- The name you enter during setup. It can be any name you like, and you can change or clear it in **Settings › Your Name**
 - Period Mode, if you use it: whether it is on, and the dates on which prayer was paused
 - Your Salah tracking choice, the prayers you log as made up (Qada Makeup) and your count of fasts to make up (Missed Fasts)
 
@@ -41,7 +41,7 @@ Qaul makes only three kinds of network request. All of them use encrypted HTTPS,
 
 ### 1. The Hijri date: AlAdhan (api.aladhan.com)
 
-- **When:** at most once a day, when a screen shows the Hijri date. If the request fails, Qaul uses its built-in calendar instead.
+- **When:** when a screen shows the Hijri date, usually once a day. Qaul asks again if a request fails or if you change the moon-sighting adjustment. Until an answer comes, it uses its built-in calendar.
 - **What is sent:** a calendar date only, such as 18-12-2026. Your location is never sent.
 
 ### 2. Qur'an audio: EveryAyah (everyayah.com), Islamic Network (cdn.islamic.network), MP3Quran (servers ending in mp3quran.net) and QuranicAudio (download.quranicaudio.com)
